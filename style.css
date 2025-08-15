@@ -1,0 +1,32 @@
+.card{
+    margin: auto;
+    
+}
+h1{
+    background-color: rgb(190, 84, 18);
+    width: 10px;
+    font-size: 20px;
+}
+h2{
+    margin-top: 2rem;
+    border: 1px;
+    padding: 10px;
+    border-radius: 5px;
+   color: rgb(255, 170, 170);
+    text-align:center;
+    background-color: rgb(176, 40, 40);
+    
+}
+body{
+    background-image: url(https://sdmntprwestus.oaiusercontent.com/files/00000000-3f70-6230-b905-a6fff02a3ca0/raw?se=2025-08-15T18%3A56%3A12Z&sp=r&sv=2024-08-04&sr=b&scid=c975be61-e53a-52b0-b4e2-7c3c21060bbc&skoid=5cab1ff4-c20d-41dc-babb-df0c2cc21dd4&sktid=a48cca56-e6da-484e-a814-9c849652bcb3&skt=2025-08-15T01%3A48%3A03Z&ske=2025-08-16T01%3A48%3A03Z&sks=b&skv=2024-08-04&sig=OF6C16xqZTl2RxSMIesrk1812ZKK1LL/uHPTL57S%2BaE%3D);
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+}
+footer{
+    color: aliceblue;
+}
+nav{
+    padding-left: 44%;
+    margin-top: 2rem;
+}
